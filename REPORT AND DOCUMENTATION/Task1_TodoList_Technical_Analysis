@@ -1,0 +1,71 @@
+# TECHNICAL ANALYSIS
+## TASK 1 – TO-DO LIST APPLICATION
+
+---
+
+## 1. Architectural Overview
+
+The To-Do List application follows a procedural execution model driven by a continuous loop. The program maintains state using an in-memory Python list and operates through menu-based user interaction.
+
+Execution Type: CLI-based  
+Programming Paradigm: Imperative  
+State Management: Volatile (RAM-based)
+
+---
+
+## 2. Data Structure Design
+
+Primary Structure:
+tasks = []
+
+Data Type: Python List  
+Storage Model: Sequential dynamic array  
+
+### Complexity Analysis
+
+Add Task (append) → O(1)  
+View Tasks (traversal) → O(n)  
+Delete Task (pop by index) → O(n)
+
+Deletion requires shifting elements, which increases time complexity linearly.
+
+---
+
+## 3. Control Flow Logic
+
+The system operates within a while True loop.
+
+Flow:
+1. Display menu
+2. Accept user input
+3. Route to operation via conditional branching
+4. Repeat until exit
+
+Branching Structure:
+if / elif / else
+
+---
+
+## 4. Error Handling
+
+- Index validation before deletion
+- Try-except block for numeric input conversion
+- Graceful handling of invalid menu choices
+
+---
+
+## 5. Limitations
+
+- No persistent storage
+- No task prioritization
+- No timestamp tracking
+- No modular class structure
+
+---
+
+## 6. Enhancement Potential
+
+- JSON file persistence
+- SQLite integration
+- Object-Oriented redesign
+- Task priority levels

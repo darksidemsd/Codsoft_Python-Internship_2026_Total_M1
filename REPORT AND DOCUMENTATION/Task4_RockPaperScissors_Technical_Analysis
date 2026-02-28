@@ -1,0 +1,57 @@
+# TECHNICAL ANALYSIS
+## TASK 4 – ROCK PAPER SCISSORS
+
+---
+
+## 1. System Model
+
+Interactive turn-based game between user and computer.
+
+Computer selection:
+random.choice(["rock", "paper", "scissors"])
+
+Execution Model:
+Loop-based with replay option
+
+---
+
+## 2. Decision Logic
+
+Game outcome determined via compound conditional expressions.
+
+Time Complexity:
+O(1) per round
+
+---
+
+## 3. Probability Distribution
+
+Each option has equal probability:
+
+1/3 ≈ 33.33%
+
+Uniform distribution ensures fairness.
+
+---
+
+## 4. Replay Architecture
+
+Controlled via loop.
+User input determines continuation.
+
+---
+
+## 5. Limitations
+
+- No score persistence
+- No advanced AI logic
+- No statistical tracking
+
+---
+
+## 6. Enhancement Scope
+
+- Score counter
+- Multi-round tournament mode
+- AI behavior prediction
+- GUI implementation

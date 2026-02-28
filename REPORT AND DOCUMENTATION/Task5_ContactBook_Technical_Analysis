@@ -1,0 +1,70 @@
+# TECHNICAL ANALYSIS
+## TASK 5 – CONTACT BOOK
+
+---
+
+## 1. Data Model
+
+Primary Structure:
+
+contacts = {
+    name: {
+        "Phone": "",
+        "Email": "",
+        "Address": ""
+    }
+}
+
+Data Structure Type: Nested Dictionary
+
+---
+
+## 2. Complexity Analysis
+
+Add Contact → O(1)  
+Search Contact → O(1) average  
+Delete Contact → O(1) average  
+View All Contacts → O(n)
+
+Dictionary hashing enables constant-time lookups.
+
+---
+
+## 3. Storage Model
+
+Data stored in volatile memory.
+No persistent storage mechanism implemented.
+
+---
+
+## 4. Input Validation
+
+Key existence checked before retrieval to prevent KeyError.
+
+if name in contacts
+
+---
+
+## 5. Scalability
+
+Efficient for small to medium datasets.
+Performance depends on Python hash table implementation.
+
+---
+
+## 6. Limitations
+
+- No persistent storage
+- No duplicate name handling
+- No input validation for email/phone format
+- No data encryption
+
+---
+
+## 7. Enhancement Potential
+
+- JSON file persistence
+- SQLite database integration
+- Regex validation
+- Data encryption layer
+- Object-Oriented redesign

@@ -1,0 +1,67 @@
+# TECHNICAL ANALYSIS
+## TASK 2 – CALCULATOR
+
+---
+
+## 1. System Overview
+
+The calculator implements arithmetic operations through conditional dispatch logic. It processes two numeric inputs and one operator input.
+
+Execution Type: Single-pass computation  
+Input Handling: Runtime interactive  
+
+---
+
+## 2. Data Type Handling
+
+Inputs are converted using:
+
+float(input())
+
+This ensures decimal precision support.
+
+---
+
+## 3. Operator Dispatch Mechanism
+
+Operators supported:
++  -  *  /
+
+Branch Logic:
+if op == "+"
+elif op == "-"
+elif op == "*"
+elif op == "/"
+
+Time Complexity: O(1)
+
+---
+
+## 4. Edge Case Handling
+
+- Division by zero validation
+- Invalid operator detection
+- Non-numeric input handling via exception
+
+---
+
+## 5. Security Consideration
+
+No use of eval() function.  
+Prevents arbitrary code execution risks.
+
+---
+
+## 6. Limitations
+
+- No expression parsing
+- No operator precedence
+- No advanced math operations
+
+---
+
+## 7. Future Improvements
+
+- Expression evaluator engine
+- Scientific calculator features
+- GUI integration

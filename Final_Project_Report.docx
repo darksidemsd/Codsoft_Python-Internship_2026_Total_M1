@@ -1,0 +1,229 @@
+# PYTHON PROGRAMMING INTERNSHIP PROJECT
+## CODSOFT Internship – Module 1
+### Developed By: Sumit Dey Sarkar
+### Environment: Kali Linux | Python 3 | JupyterLab
+
+---
+
+# 1. ABSTRACT
+
+This project comprises five independent Python-based command-line applications developed as part of the CODSOFT Python Programming Internship. The objective was to demonstrate practical implementation of fundamental programming concepts including control flow, modular logic, data structures, user interaction, and basic validation mechanisms.
+
+Each module was developed using structured programming principles and executed within a controlled Python virtual environment on Kali Linux.
+
+---
+
+# 2. OBJECTIVES
+
+The primary objectives of this project were:
+
+- To strengthen understanding of Python syntax and logic building
+- To design interactive CLI-based applications
+- To apply data structures such as lists and dictionaries
+- To implement user input validation and exception handling
+- To structure a professional software repository
+
+---
+
+# 3. SYSTEM REQUIREMENTS
+
+## Hardware Requirements
+- Minimum 4GB RAM
+- 20GB free storage
+
+## Software Requirements
+- Kali Linux (Latest Stable Version)
+- Python 3.x
+- JupyterLab
+- Git for version control
+
+---
+
+# 4. PROJECT STRUCTURE
+Python_Internship_Codsoft_M1/
+│
+├── CODE/
+│ ├── TASK_1_TO-DO LIST.ipynb
+│ ├── TASK_2_CALCULATOR.ipynb
+│ ├── TASK_3_PASSWORD GENERATOR.ipynb
+│ ├── TASK_4_ROCK PAPER SCISSORS.ipynb
+│ └── TASK_5_CONTACT BOOK.ipynb
+│
+└── REPORT AND DOCUMENTATION/
+|___Final_Project_Report
+└── Readme.md
+
+
+This structure ensures separation of implementation and documentation, following professional project organization standards.
+
+---
+
+# 5. MODULE DESCRIPTIONS
+
+---
+
+## 5.1 TASK 1 – TO-DO LIST APPLICATION
+
+### Description
+A command-line task management application that allows users to manage daily tasks efficiently.
+
+### Functionalities
+- Add task
+- View task list
+- Delete task
+- Exit program
+
+### Concepts Used
+- Lists
+- While loops
+- Conditional branching
+- Exception handling
+
+### Algorithm Flow
+1. Display menu options
+2. Accept user choice
+3. Perform operation based on input
+4. Repeat until user exits
+
+---
+
+## 5.2 TASK 2 – CALCULATOR
+
+### Description
+A basic arithmetic calculator performing fundamental mathematical operations.
+
+### Supported Operations
+- Addition
+- Subtraction
+- Multiplication
+- Division (with zero validation)
+
+### Concepts Used
+- Conditional statements
+- Float conversion
+- Error validation
+
+### Algorithm Flow
+1. Accept two numerical inputs
+2. Accept operator input
+3. Evaluate based on operator
+4. Display result
+
+---
+
+## 5.3 TASK 3 – PASSWORD GENERATOR
+
+### Description
+A random password generator capable of generating secure passwords of custom length.
+
+### Functionalities
+- User-defined password length
+- Inclusion of letters, digits, and special characters
+
+### Libraries Used
+- random
+- string
+
+### Concepts Used
+- Random selection
+- Iterative logic
+- String concatenation
+
+---
+
+## 5.4 TASK 4 – ROCK PAPER SCISSORS GAME
+
+### Description
+An interactive game between user and computer using random decision logic.
+
+### Functionalities
+- User selection
+- Random computer selection
+- Winner determination
+- Replay option
+
+### Concepts Used
+- Random module
+- Conditional evaluation
+- Loop control
+
+### Game Logic
+- Rock beats Scissors
+- Scissors beat Paper
+- Paper beats Rock
+
+---
+
+## 5.5 TASK 5 – CONTACT BOOK
+
+### Description
+A mini contact management system storing user data in dictionary format.
+
+### Functionalities
+- Add contact
+- View contacts
+- Search contact
+- Delete contact
+
+### Data Structure Used
+Dictionary:
+{
+"Name": {
+"Phone": "",
+"Email": "",
+"Address": ""
+}
+}
+
+
+### Concepts Used
+- Nested dictionaries
+- Key-based search
+- Data deletion
+
+---
+
+# 6. ERROR HANDLING IMPLEMENTATION
+
+Basic input validation and exception handling were implemented to prevent:
+- Invalid numeric input
+- Division by zero
+- Out-of-range index access
+- Invalid menu selections
+
+---
+
+# 7. LEARNING OUTCOMES
+
+Through this project, the following skills were strengthened:
+
+- Logical problem solving
+- CLI-based application design
+- Modular coding
+- Structured project organization
+- Git-based version control
+- Professional documentation writing
+
+---
+
+# 8. FUTURE ENHANCEMENTS
+
+Potential improvements include:
+
+- GUI implementation using Tkinter
+- Persistent data storage using JSON/CSV
+- Database integration (SQLite/MySQL)
+- Object-Oriented Programming refactor
+- Deployment as standalone executables
+
+---
+
+# 9. CONCLUSION
+
+This internship project successfully demonstrates foundational programming competence in Python. Each module reflects structured development practices and application of fundamental computer science principles.
+
+The organized folder hierarchy and technical documentation ensure the project adheres to professional submission standards suitable for academic and internship evaluation.
+
+---
+
+# END OF REPORT
